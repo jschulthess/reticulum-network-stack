@@ -1,0 +1,5 @@
+# Build with the Maven that JitPack provides. The wrapper it generates otherwise can't download Maven.
+jdk:
+  - openjdk17
+install:
+  - mvn -B clean install -DskipTests
